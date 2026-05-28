@@ -1,0 +1,6 @@
+@PC1_HostAddress = http://localhost:5047
+
+GET {{PC1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
